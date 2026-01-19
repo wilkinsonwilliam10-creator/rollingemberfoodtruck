@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rolling Ember Food Truck</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #ff8c00;
+  --dark: #0f0f0f;
+  --light: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: var(--dark);
+  color: var(--light);
+}
+
+header {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1550547660-d9450f859349") center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 { font-size: 3rem; }
+header p { font-size: 1.2rem; margin-bottom: 25px; }
+
+.call-btn {
+  background: var(--primary);
+  color: #000;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  color: var(--primary);
+  text-align: center;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+footer {
+  background: #000;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.floating-call {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--primary);
+  color: #000;
+  padding: 15px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Rolling Ember Food Truck</h1>
+  <p>Flame-grilled street food done right 🔥</p>
+  <a href="tel:6174829361" class="call-btn">📞 Call Now</a>
+</header>
+
+<section>
+  <h2>Our Story</h2>
+  <p style="text-align:center;">
+    Rolling Ember is a fictional food truck built as an example website.
+    Everything you see here is placeholder content meant to show layout, style, and features.
+  </p>
+</section>
+
+<section>
+  <h2>Fan Favorites</h2>
+  <div class="menu">
+    <div class="card">
+      <h3>🔥 Ember Smash Burger</h3>
+      <p>Double smashed beef, American cheese, caramelized onions</p>
+    </div>
+    <div class="card">
+      <h3>🌮 Firebird Chicken Tacos</h3>
+      <p>Chili-lime grilled chicken, slaw, crema</p>
+    </div>
+    <div class="card">
+      <h3>🍟 Inferno Fries</h3>
+      <p>Cheese sauce, bacon, jalapeños</p>
+    </div>
+  </div>
+</section>
+
+<section style="text-align:center;">
+  <h2>Find the Truck</h2>
+  <p>📍 Rotating locations • Events • Catering</p>
+  <p>📸 Instagram: @RollingEmberEats</p>
+</section>
+
+<footer>
+  © 2026 Rolling Ember Food Truck — Example Website
+</footer>
+
+<a href="tel:6174829361" class="floating-call">📞 Call</a>
+
+</body>
+</html>
